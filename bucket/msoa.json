@@ -1,5 +1,5 @@
 {
-    "version": "0.1.5",
+    "version": "0.1.6",
     "description": "Run apps and installers built for a newer macOS or Windows on the system you already have.",
     "homepage": "https://github.com/ciao22king/MSoA",
     "license": "Apache-2.0",
@@ -7,9 +7,9 @@
         "MSoA changes nothing until you ask it to.",
         "Try: msoa help   |   msoa doctor   |   msoa compat .\\SomeApp.exe"
     ],
-    "url": "https://github.com/ciao22king/MSoA/releases/download/v0.1.5/msoa-0.1.5.zip",
-    "hash": "1f1171031ac873a6400e69b96997dacc45171d622cd7d4d769a91bdc22b7d11a",
-    "extract_dir": "MSoA-0.1.5\\win\\bin",
+    "url": "https://github.com/ciao22king/MSoA/releases/download/v0.1.6/msoa-0.1.6.zip",
+    "hash": "7dd17b445da6a1dd63faab2f0a2e93f3f55cbed18e20a01319e94c7be91abaa3",
+    "extract_dir": "MSoA-0.1.6\\win\\bin",
     "bin": [["msoa.exe", "msoa"]],
     "checkver": "github",
     "autoupdate": {
